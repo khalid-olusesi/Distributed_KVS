@@ -10,7 +10,9 @@ The project was developed around four engineering objectives:
 - Replication latency: Keep replication lag below 50ms.
 - Data redistribution: Minimize key movement when nodes join or leave the cluster.
 - Network efficiency: Keep heartbeat traffic below 5% of total network traffic.
+
 Features
+
 - Distributed key-value storage with concurrency protection.
 - Consistent hashing for distributing keys across cluster nodes.
 - Virtual nodes for improving key distribution.
